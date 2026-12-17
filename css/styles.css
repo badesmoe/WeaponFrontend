@@ -1,0 +1,153 @@
+/* WeaponFrontend – styles.css
+   Indlæses EFTER Bootstrap, så reglerne her overskriver Bootstraps standard. */
+
+:root {
+    --bg: #14161a;
+    --surface: #1e2127;
+    --surface-2: #262a31;
+    --border: #343941;
+    --text: #e6e8eb;
+    --muted: #9aa1ab;
+    --accent: #e0a526;
+    --accent-hover: #f0b93a;
+    --danger: #e5534b;
+    --radius: 10px;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    min-height: 100vh;
+}
+
+#app {
+    max-width: 960px;
+    padding-bottom: 3rem;
+}
+
+h1 {
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+/* ---------- Fejlbeskeder ---------- */
+.text-danger {
+    color: var(--danger) !important;
+    background: rgba(229, 83, 75, 0.1);
+    border: 1px solid rgba(229, 83, 75, 0.35);
+    border-radius: var(--radius);
+    padding: 0.6rem 0.9rem;
+}
+
+/* ---------- Formularer ---------- */
+form {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1rem;
+}
+
+.form-control {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    color: var(--text);
+    border-radius: 8px;
+}
+
+.form-control::placeholder {
+    color: var(--muted);
+}
+
+.form-control:focus {
+    background: var(--surface-2);
+    color: var(--text);
+    border-color: var(--accent);
+    box-shadow: 0 0 0 0.2rem rgba(224, 165, 38, 0.25);
+}
+
+/* ---------- Knapper ---------- */
+.btn {
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.btn-primary,
+.btn-success {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #1a1a1a;
+}
+
+.btn-primary:hover,
+.btn-success:hover,
+.btn-primary:focus,
+.btn-success:focus {
+    background: var(--accent-hover);
+    border-color: var(--accent-hover);
+    color: #1a1a1a;
+}
+
+.btn-warning {
+    background: transparent;
+    border: 1px solid var(--accent);
+    color: var(--accent);
+}
+
+.btn-warning:hover {
+    background: var(--accent);
+    color: #1a1a1a;
+}
+
+.btn-outline-secondary {
+    border-color: var(--border);
+    color: var(--muted);
+}
+
+.btn-outline-secondary:hover {
+    background: var(--surface-2);
+    border-color: var(--muted);
+    color: var(--text);
+}
+
+/* ---------- Tabel ---------- */
+.table {
+    --bs-table-bg: var(--surface);
+    --bs-table-color: var(--text);
+    --bs-table-striped-bg: var(--surface-2);
+    --bs-table-striped-color: var(--text);
+    --bs-table-border-color: var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    border: 1px solid var(--border);
+}
+
+.table thead th {
+    background: var(--surface-2);
+    color: var(--muted);
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 0.06em;
+    border-bottom: 1px solid var(--border);
+}
+
+.table td,
+.table th {
+    vertical-align: middle;
+    padding: 0.75rem 1rem;
+}
+
+.table tbody tr:hover > * {
+    background: #2d323a;
+}
+
+/* ---------- Login-side ---------- */
+.justify-content-center.mt-5 {
+    min-height: 70vh;
+    align-items: center;
+}
+
+.justify-content-center.mt-5 form {
+    padding: 1.5rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
